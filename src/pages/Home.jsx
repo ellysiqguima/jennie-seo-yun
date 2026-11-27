@@ -1,4 +1,3 @@
-
 import '../styles/home.css'
 
 import heroImage from '../assets/images/hero-jennie.jpg'
@@ -48,7 +47,7 @@ function Home() {
           />
 
           <span className="hero-image-caption">
-            SEO-YUN — OFFICIAL PORTRAIT
+            SEO-YUN — RETRATO OFICIAL
           </span>
         </div>
       </section>
