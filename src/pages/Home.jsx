@@ -5,6 +5,7 @@ import profileImage from '../assets/images/luxury-editorial.jpg'
 import Discography from '../components/Discography'
 import Gallery from '../components/Gallery'
 import News from '../components/News'
+import Merch from '../components/Merch'
 
 function Home() {
   return (
@@ -150,6 +151,7 @@ function Home() {
       <Discography/>
       <Gallery/>
       <News/>
+      <Merch/>
     </>
   )
 }
