@@ -1,6 +1,6 @@
 import '../styles/home.css'
 
-import heroImage from '../assets/images/hero-jennie.png'
+import heroImage from '../assets/images/hero-jennie.jpg'
 import profileImage from '../assets/images/luxury-editorial.jpg'
 import Discography from '../components/Discography'
 import Gallery from '../components/Gallery'
